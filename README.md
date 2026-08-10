@@ -3,7 +3,7 @@
 这是一个专为“外教社·词达人杯”全国大学生英语词汇能力大赛（职业院校组）国赛冲刺准备的**开源全栈 AI 模拟考试与备考系统**。本系统采用轻量无状态架构，支持 100% 还原国赛 160 题长卷，集成大语言模型动态命题与通义万相多模态生图技术。
 
 👉 **项目开源地址**：[https://github.com/hanyuheng72/Vocab-Go-Practice-Questions](https://github.com/hanyuheng72/Vocab-Go-Practice-Questions)  
-👉 **预览演示地址**：[http://xhswriter.top](http://xhswriter.top) *(若未备案可能需通过 IP 临时访问)*
+👉 **预览演示地址**：[http://xhswriter.top](http://xhswriter.top) 
 
 ---
 
