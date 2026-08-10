@@ -30,12 +30,5 @@
 - **域名加速 proxy**：`GitHub Pages` (通过 iframe 静态嵌套，自带全球 CDN 加速)
 
 ---
-
-## 💻 本地运行指南
-
-如果您想在本地电脑或您自己的云服务器上运行此项目：
-
-### 1. 克隆项目
-```bash
 git clone https://github.com/hanyuheng72/Vocab-Go-Practice-Questions.git
 cd Vocab-Go-Practice-Questions
