@@ -29,6 +29,3 @@
 - **部署/托管**：`Streamlit Community Cloud` (零硬件成本云端托管)
 - **域名加速 proxy**：`GitHub Pages` (通过 iframe 静态嵌套，自带全球 CDN 加速)
 
----
-git clone https://github.com/hanyuheng72/Vocab-Go-Practice-Questions.git
-cd Vocab-Go-Practice-Questions
